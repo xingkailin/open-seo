@@ -90,7 +90,7 @@
     "@tanstack/react-query": "^5.101.2",
     "@tanstack/react-router": "^1.170.16",
     "@tanstack/react-router-devtools": "^1.167.0",
-    "@tanstack/react-start": "^1.168.26",
+    "@tanstack/react-start": "^1.168.60",
     "@tanstack/react-table": "^8.21.3",
     "agents": "0.20.1",
     "ai": "^6.0.199",
@@ -99,7 +99,7 @@
     "cloudflare": "^5.2.0",
     "daisyui": "^5.5.5",
     "drizzle-orm": "^0.45.2",
-    "fast-xml-parser": "^5.4.1",
+    "fast-xml-parser": "^5.12.1",
     "htmlparser2": "^10.1.0",
     "jose": "^6.0.12",
     "lucide-react": "^0.542.0",
@@ -118,7 +118,7 @@
     "tailwindcss": "^4.1.16",
     "tldts": "^7.0.25",
     "yaml": "^2.9.0",
-    "zod": "^4.1.12"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^1.42.3",
@@ -147,7 +147,7 @@
     "prettier": "^3.6.2",
     "tsx": "^4.22.4",
     "typescript": "^5.9.3",
-    "vite": "^7.3.6",
+    "vite": "^7.3.7",
     "vite-tsconfig-paths": "^5.1.4",
     "vitest": "^3.2.6",
     "wrangler": "^4.105.0"
